@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Bartek Muklewicz">
+  <meta name="description" content="Mapa Google i lokalizacje siedmiu cudów świata.">
+  <meta name="keywords" content="7 cudów świata, mapa, Koloseum, Taj Mahal, Machu Picchu, Petra, Wielki Mur Chiński, Chichén Itzá, Chrystus Odkupiciel">
+  <title>7 cudów świata – mapa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="start">
+  <header class="naglowek">
+    <h1 class="logo">
+      <span class="logo-ikona" aria-hidden="true"></span>
+      <span class="logo-tekst">7 cudów świata</span>
+    </h1>
+  </header>
+
+  <input type="checkbox" id="menu-przelacznik" class="menu-przelacznik">
+  <label for="menu-przelacznik" class="menu-przycisk">☰ Menu</label>
+  <nav class="menu" aria-label="Menu główne">
+    <ul class="menu-lista">
+      <li><a href="index.html">Strona główna</a></li>
+      <li><a href="cuda.html">Opisy cudów</a></li>
+      <li><a href="mapa.html" aria-current="page">Mapa</a></li>
+      <li><a href="ankieta.html">Ankieta</a></li>
+    </ul>
+  </nav>
+
+  <main class="tresc">
+    <section id="mapa-sekcja" class="szeroki mapa">
+      <h2>Mapa Google</h2>
+      <p>Mapa pokazuje okolice Koloseum w Rzymie. Lokalizacje pozostałych cudów znajdziesz na liście poniżej.</p>
+      <iframe src="https://www.google.com/maps?q=Koloseum,+Rzym&amp;output=embed" title="Mapa Google z lokalizacją Koloseum w Rzymie" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <section id="lokalizacje">
+      <h2>Lokalizacje cudów</h2>
+      <ol>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Chichen+Itza" target="_blank" rel="noopener noreferrer">Chichén Itzá, Meksyk</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Christ+the+Redeemer+Rio+de+Janeiro" target="_blank" rel="noopener noreferrer">Chrystus Odkupiciel, Rio de Janeiro</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Great+Wall+of+China" target="_blank" rel="noopener noreferrer">Wielki Mur Chiński</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Machu+Picchu" target="_blank" rel="noopener noreferrer">Machu Picchu, Peru</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Petra+Jordan" target="_blank" rel="noopener noreferrer">Petra, Jordania</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Colosseum+Rome" target="_blank" rel="noopener noreferrer">Koloseum, Rzym</a></li>
+        <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Taj+Mahal+Agra" target="_blank" rel="noopener noreferrer">Tadź Mahal, Agra</a></li>
+      </ol>
+    </section>
+
+    <p><a href="#start">Wróć na górę</a></p>
+  </main>
+
+  <aside class="ciekawostki" aria-labelledby="ciekawostki-tytul">
+    <h2 id="ciekawostki-tytul">Wiesz, że…</h2>
+    <ul>
+      <li>Koloseum w Rzymie mogło pomieścić około 50 tysięcy widzów.</li>
+      <li>Tadź Mahal zbudowano z białego marmuru.</li>
+      <li>Wielki Mur Chiński ma ponad 20 tysięcy kilometrów długości.</li>
+    </ul>
+    <p><a href="https://pl.wikipedia.org/wiki/Nowe_siedem_cud%C3%B3w_%C5%9Bwiata" target="_blank" rel="noopener noreferrer">Więcej o Nowych Siedmiu Cudach Świata</a></p>
+  </aside>
+
+  <footer class="stopka">
+    <p>Autor strony: Bartek Muklewicz</p>
+    <p>Klasa: 2ta</p>
+  </footer>
+</body>
+</html>

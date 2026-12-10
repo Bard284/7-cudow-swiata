@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Bartek Muklewicz">
+  <meta name="description" content="Krótka ankieta o stronie o siedmiu cudach świata.">
+  <meta name="keywords" content="7 cudów świata, ankieta, formularz, Koloseum, Taj Mahal, Machu Picchu">
+  <title>7 cudów świata – ankieta</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="start">
+  <header class="naglowek">
+    <h1 class="logo">
+      <span class="logo-ikona" aria-hidden="true"></span>
+      <span class="logo-tekst">7 cudów świata</span>
+    </h1>
+  </header>
+
+  <input type="checkbox" id="menu-przelacznik" class="menu-przelacznik">
+  <label for="menu-przelacznik" class="menu-przycisk">☰ Menu</label>
+  <nav class="menu" aria-label="Menu główne">
+    <ul class="menu-lista">
+      <li><a href="index.html">Strona główna</a></li>
+      <li><a href="cuda.html">Opisy cudów</a></li>
+      <li><a href="mapa.html">Mapa</a></li>
+      <li><a href="ankieta.html" aria-current="page">Ankieta</a></li>
+    </ul>
+  </nav>
+
+  <main class="tresc">
+    <section class="szeroki">
+      <h2>Ankieta o stronie</h2>
+      <p>Odpowiedz na kilka pytań. Ankieta jest krótka i zajmie chwilę.</p>
+
+      <form id="ankieta" class="ankieta">
+        <fieldset>
+          <legend>1. Jak oceniasz tę stronę?</legend>
+          <label class="opcja"><input type="radio" name="ocena" value="5" required> Bardzo dobrze</label>
+          <label class="opcja"><input type="radio" name="ocena" value="4"> Dobrze</label>
+          <label class="opcja"><input type="radio" name="ocena" value="3"> Średnio</label>
+          <label class="opcja"><input type="radio" name="ocena" value="2"> Słabo</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>2. Który cud chciałbyś zobaczyć najbardziej?</legend>
+          <label for="ulubiony">Wybierz z listy:</label>
+          <select id="ulubiony" name="ulubiony">
+            <option value="">-- wybierz --</option>
+            <option value="chichen-itza">Chichén Itzá</option>
+            <option value="chrystus">Chrystus Odkupiciel</option>
+            <option value="mur">Wielki Mur Chiński</option>
+            <option value="machu-picchu">Machu Picchu</option>
+            <option value="petra">Petra</option>
+            <option value="koloseum">Koloseum</option>
+            <option value="tadz-mahal">Tadź Mahal</option>
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>3. Jakie elementy strony lubisz? Zaznacz kilka.</legend>
+          <label class="opcja"><input type="checkbox" name="elementy" value="galeria"> Galeria</label>
+          <label class="opcja"><input type="checkbox" name="elementy" value="film"> Film</label>
+          <label class="opcja"><input type="checkbox" name="elementy" value="mapa"> Mapa</label>
+          <label class="opcja"><input type="checkbox" name="elementy" value="tabela"> Tabela</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>4. Dane i liczby</legend>
+          <label for="imie">Imię:</label>
+          <input type="text" id="imie" name="imie" maxlength="40" autocomplete="given-name">
+
+          <label for="liczba">Ile cudów świata widziałeś/widziałaś osobiście? (liczba od 0 do 7)</label>
+          <input type="number" id="liczba" name="liczba" min="0" max="7" step="1">
+
+          <label for="komentarz">Krótki komentarz:</label>
+          <textarea id="komentarz" name="komentarz" rows="4" maxlength="300"></textarea>
+        </fieldset>
+
+        <div class="przyciski">
+          <button type="submit" class="wyslij">Wyślij</button>
+          <button type="reset" class="wyczysc">Wyczyść</button>
+        </div>
+        <p id="podziekowanie" class="podziekowanie" hidden>Dziękuję za wypełnienie ankiety!</p>
+      </form>
+    </section>
+
+    <p><a href="#start">Wróć na górę</a></p>
+  </main>
+
+  <aside class="ciekawostki" aria-labelledby="ciekawostki-tytul">
+    <h2 id="ciekawostki-tytul">Wiesz, że…</h2>
+    <ul>
+      <li>Koloseum w Rzymie mogło pomieścić około 50 tysięcy widzów.</li>
+      <li>Tadź Mahal zbudowano z białego marmuru.</li>
+      <li>Wielki Mur Chiński ma ponad 20 tysięcy kilometrów długości.</li>
+    </ul>
+    <p><a href="https://pl.wikipedia.org/wiki/Nowe_siedem_cud%C3%B3w_%C5%9Bwiata" target="_blank" rel="noopener noreferrer">Więcej o Nowych Siedmiu Cudach Świata</a></p>
+  </aside>
+
+  <footer class="stopka">
+    <p>Autor strony: Bartek Muklewicz</p>
+    <p>Klasa: 2ta</p>
+  </footer>
+
+</body>
+</html>

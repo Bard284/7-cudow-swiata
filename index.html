@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Bartek Muklewicz">
+  <meta name="description" content="Strona o siedmiu cudach świata: opisy, galeria, film, mapa Google i krótka ankieta.">
+  <meta name="keywords" content="7 cudów świata, Koloseum, Taj Mahal, Machu Picchu, Petra, Wielki Mur Chiński, Chichén Itzá, Chrystus Odkupiciel">
+  <title>7 cudów świata – strona główna</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="start">
+  <header class="naglowek">
+    <h1 class="logo">
+      <span class="logo-ikona" aria-hidden="true"></span>
+      <span class="logo-tekst">7 cudów świata</span>
+    </h1>
+  </header>
+
+  <input type="checkbox" id="menu-przelacznik" class="menu-przelacznik">
+  <label for="menu-przelacznik" class="menu-przycisk">☰ Menu</label>
+  <nav class="menu" aria-label="Menu główne">
+    <ul class="menu-lista">
+      <li><a href="index.html" aria-current="page">Strona główna</a></li>
+      <li><a href="cuda.html">Opisy cudów</a></li>
+      <li><a href="mapa.html">Mapa</a></li>
+      <li><a href="ankieta.html">Ankieta</a></li>
+    </ul>
+  </nav>
+
+  <main class="tresc">
+    <section id="witaj" class="szeroki">
+      <h2>Witaj na stronie o siedmiu cudach świata</h2>
+      <p>Na tej stronie opisuję siedem budowli, które w 2007 roku zostały wybrane w ogólnoświatowym głosowaniu jako Nowe Siedem Cudów Świata.</p>
+      <p>Skróty do sekcji tej strony: <a href="#galeria">galeria</a> i <a href="#film">film</a>.</p>
+      <ul>
+        <li><a href="cuda.html">Opisy siedmiu cudów, spis treści i tabela</a></li>
+        <li><a href="mapa.html">Mapa Google z lokalizacjami</a></li>
+        <li><a href="ankieta.html">Krótka ankieta</a></li>
+      </ul>
+    </section>
+
+    <section id="galeria" class="szeroki">
+      <h2>Galeria</h2>
+      <div class="galeria" role="region" aria-label="Automatyczna galeria ilustracji">
+        <img src="media/zdjecia/01-chichen-itza.jpg" alt="Zdjęcie: piramidy El Castillo w Chichén Itzá">
+        <img src="media/zdjecia/02-christ-redeemer.jpg" alt="Zdjęcie: posągu Chrystusa Odkupiciela nad Rio de Janeiro">
+        <img src="media/zdjecia/03-great-wall.jpg" alt="Zdjęcie: Wielkiego Muru Chińskiego wijącego się po wzgórzach">
+        <img src="media/zdjecia/04-machu-picchu.jpg" alt="Zdjęcie: tarasów inkaskiego miasta Machu Picchu w Andach">
+        <img src="media/zdjecia/05-petra.jpg" alt="Zdjęcie: fasady Skarbca w skalnym mieście Petra">
+        <img src="media/zdjecia/06-colosseum.jpg" alt="Zdjęcie: Koloseum w Rzymie">
+        <img src="media/zdjecia/07-taj-mahal.jpg" alt="Zdjęcie: mauzoleum Tadź Mahal z kopułą i minaretami">
+      </div>
+    </section>
+
+    <section id="film">
+      <h2>Film: Machu Picchu</h2>
+      <p>Timelapse chmur nad Machu Picchu (nagranie z Wikimedia Commons).</p>
+      <video controls preload="metadata" width="1080" height="606" poster="media/zdjecia/04-machu-picchu.jpg">
+        <source src="media/film/machu-timelapse.mp4" type="video/mp4">
+        <source src="media/film/machu-timelapse.webm" type="video/webm">
+        <p>Twoja przeglądarka nie odtwarza wideo. <a href="media/film/machu-timelapse.mp4">Pobierz film</a></p>
+      </video>
+    </section>
+
+    <section id="pokaz">
+      <h2>Pokaz zdjęć</h2>
+      <p>Krótki film złożony ze zdjęć wszystkich siedmiu cudów.</p>
+      <video controls preload="metadata" width="1200" height="750" poster="media/zdjecia/01-chichen-itza.jpg">
+        <source src="media/film/7-cudow-swiata.mp4" type="video/mp4">
+        <p>Twoja przeglądarka nie odtwarza wideo. <a href="media/film/7-cudow-swiata.mp4">Pobierz film</a></p>
+      </video>
+    </section>
+    <section id="zrodla" class="zrodla">
+      <h2>Źródła zdjęć i filmu (licencje)</h2>
+      <p>Zdjęcia i film pochodzą z Wikimedia Commons i są dostępne na wolnych licencjach:</p>
+      <ul>
+        <li>Chichén Itzá — Bjørn Christian Tørrissen, CC BY-SA 3.0 (<a href="https://commons.wikimedia.org/wiki/File:Chichen-Itza-Castillo-Seen-From-East.JPG" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Chrystus Odkupiciel — Donatas Dabravolskas, CC BY-SA 4.0 (<a href="https://commons.wikimedia.org/wiki/File:Redentor_Over_Clouds_1.jpg" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Wielki Mur Chiński — CEphoto, Uwe Aranas, CC BY-SA 3.0 (<a href="https://commons.wikimedia.org/wiki/File:Badaling_China_Great-Wall-of-China-02.jpg" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Machu Picchu — Diego Delso, CC BY-SA 4.0 (<a href="https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Per%C3%BA,_2015-07-30,_DD_60.JPG" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Petra — Vyacheslav Argenberg, CC BY 4.0 (<a href="https://commons.wikimedia.org/wiki/File:Al-Khazneh_(The_Treasury)_2,_Petra,_Jordan.jpg" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Koloseum — Wilfredo Rodríguez, CC0 (<a href="https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Tadź Mahal — Yann (edycja: King of Hearts), CC BY-SA 4.0 (<a href="https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Film „Machu Picchu timelapse” — Subhashish Panigrahi, CC BY-SA 4.0 (<a href="https://commons.wikimedia.org/wiki/File:Machu_Picchu_Timelapse%E2%80%94Cloudy_Morning_02.webm" target="_blank" rel="noopener noreferrer">źródło</a>)</li>
+        <li>Narracja głosowa — synteza mowy (RHVoice, głos polski), tekst własny; pokaz zdjęć złożony z powyższych fotografii.</li>
+      </ul>
+    </section>
+
+    <p><a href="#start">Wróć na górę</a></p>
+  </main>
+
+  <aside class="ciekawostki" aria-labelledby="ciekawostki-tytul">
+    <h2 id="ciekawostki-tytul">Wiesz, że…</h2>
+    <ul>
+      <li>Koloseum w Rzymie mogło pomieścić około 50 tysięcy widzów.</li>
+      <li>Tadź Mahal zbudowano z białego marmuru.</li>
+      <li>Wielki Mur Chiński ma ponad 20 tysięcy kilometrów długości.</li>
+    </ul>
+    <p><a href="https://pl.wikipedia.org/wiki/Nowe_siedem_cud%C3%B3w_%C5%9Bwiata" target="_blank" rel="noopener noreferrer">Więcej o Nowych Siedmiu Cudach Świata</a></p>
+  </aside>
+
+  <footer class="stopka">
+    <p>Autor strony: Bartek Muklewicz</p>
+    <p>Klasa: 2ta</p>
+  </footer>
+</body>
+</html>
